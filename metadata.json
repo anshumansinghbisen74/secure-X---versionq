@@ -1,0 +1,6 @@
+{
+  "name": "SECUREX",
+  "description": "AES-256 encrypted file sharing app with QR code access, self-destruct timers, view limits, S3 storage, and real-time access notifications.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
